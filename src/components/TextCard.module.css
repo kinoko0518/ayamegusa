@@ -1,0 +1,57 @@
+.card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 1.5rem;
+    /* 幅・高さ共に固定してホバー時のサイズ変化を防止 */
+    width: 400px;
+    height: 320px;
+    position: relative;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.parsed {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    /* カード内に収まるようサイズ制限 */
+    width: 100%;
+    height: calc(100% - 2rem);
+    overflow: hidden;
+}
+
+.original {
+    font-size: 0.8rem;
+    line-height: 1.6;
+    height: calc(100% - 2rem);
+    overflow: auto;
+}
+
+.original pre {
+    white-space: pre-wrap;
+    word-break: break-all;
+    font-family: "Noto Serif JP", serif;
+    margin: 0;
+}
+
+.source {
+    position: absolute;
+    bottom: 0.75rem;
+    right: 1rem;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.source:hover {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: underline;
+}

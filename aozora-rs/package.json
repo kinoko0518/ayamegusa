@@ -1,0 +1,17 @@
+{
+  "name": "aozora-rs-xhtml",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "aozora_rs_xhtml_bg.wasm",
+    "aozora_rs_xhtml.js",
+    "aozora_rs_xhtml_bg.js",
+    "aozora_rs_xhtml.d.ts"
+  ],
+  "main": "aozora_rs_xhtml.js",
+  "types": "aozora_rs_xhtml.d.ts",
+  "sideEffects": [
+    "./aozora_rs_xhtml.js",
+    "./snippets/*"
+  ]
+}

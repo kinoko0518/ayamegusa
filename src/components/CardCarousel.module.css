@@ -1,0 +1,13 @@
+.carousel {
+    padding: 2rem 0;
+    overflow: hidden;
+    width: 100%;
+}
+
+.track {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 2rem;
+    /* スムーズなアニメーションのためにwill-changeを指定 */
+    will-change: transform;
+}

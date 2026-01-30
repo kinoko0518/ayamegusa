@@ -1,0 +1,172 @@
+:root {
+    --bg-bottom: #a4433e;
+    --bg-top: #182735;
+    --text-colour: white;
+    --card-bg: rgba(30, 30, 30, 1);
+    --card-text: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Noto Serif JP", "Yu Mincho", serif;
+    color: var(--text-colour);
+    background-image:
+        url('data:image/svg+xml,%3Csvg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.5"/%3E%3C/svg%3E'),
+        linear-gradient(to bottom, var(--bg-top), var(--bg-bottom));
+    background-attachment: fixed;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+/* 縦書き用ユーティリティ */
+.tategaki {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+/* aozora-rsパース結果用スタイル */
+.aozora-content ruby rt {
+    font-size: 0.5em;
+}
+
+/* 基本レイアウト */
+.aozora-content .title {
+    font-size: 2em;
+    text-align: center;
+    margin-block-end: 0.5em;
+}
+
+.aozora-content .author {
+    font-size: 1.3em;
+    text-align: center;
+    margin-block-end: 1em;
+}
+
+.aozora-content .grounded {
+    text-align: right;
+}
+
+.aozora-content .hinv {
+    text-combine-upright: all;
+}
+
+/* インデント */
+.aozora-content .indent-2 {
+    margin-top: 2em;
+    /* 縦書きなのでmargin-topがインデントになる場合が多いが、writing-mode依存。一旦オリジナルの意図を汲む */
+}
+
+/* 縦書き時のインデント（aozora-rsの出力構造に依存） */
+.aozora-content .jisage {
+    text-indent: 2em;
+}
+
+/* 傍線 (Bosen) */
+.aozora-content .bosen-solid {
+    text-decoration-style: solid;
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+}
+
+.aozora-content .bosen-double {
+    text-decoration-style: double;
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+}
+
+.aozora-content .bosen-chan {
+    text-decoration-style: dotted;
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+}
+
+.aozora-content .bosen-dashed {
+    text-decoration-style: dashed;
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+}
+
+.aozora-content .bosen-wavy {
+    text-decoration-style: wavy;
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+}
+
+/* 傍点 (Boten) */
+.aozora-content .sesame {
+    font-style: normal;
+    text-emphasis-style: filled sesame;
+    -webkit-text-emphasis-style: filled sesame;
+    display: inline;
+}
+
+.aozora-content .open-sesame {
+    font-style: normal;
+    text-emphasis-style: open sesame;
+    -webkit-text-emphasis-style: open sesame;
+    display: inline;
+}
+
+.aozora-content .circle {
+    font-style: normal;
+    text-emphasis-style: open circle;
+    -webkit-text-emphasis-style: open circle;
+    display: inline;
+}
+
+.aozora-content .circle-filled {
+    font-style: normal;
+    text-emphasis-style: filled circle;
+    -webkit-text-emphasis-style: filled circle;
+    display: inline;
+}
+
+.aozora-content .double-circle {
+    font-style: normal;
+    text-emphasis-style: open double-circle;
+    -webkit-text-emphasis-style: open double-circle;
+    display: inline;
+}
+
+.aozora-content .hebinome {
+    font-style: normal;
+    text-emphasis-style: filled double-circle;
+    -webkit-text-emphasis-style: filled double-circle;
+    display: inline;
+}
+
+.aozora-content .triangle {
+    font-style: normal;
+    text-emphasis-style: open triangle;
+    -webkit-text-emphasis-style: open triangle;
+    display: inline;
+}
+
+.aozora-content .triangle-filled {
+    font-style: normal;
+    text-emphasis-style: filled triangle;
+    -webkit-text-emphasis-style: filled triangle;
+    display: inline;
+}
+
+.aozora-content .crossing {
+    font-style: normal;
+    text-emphasis-style: "×";
+    -webkit-text-emphasis-style: "×";
+    display: inline;
+}
+
+/* 旧互換用 (念のため残す) */
+.aozora-content .bouten {
+    text-emphasis: filled circle;
+    -webkit-text-emphasis: filled circle;
+    font-style: normal;
+}
